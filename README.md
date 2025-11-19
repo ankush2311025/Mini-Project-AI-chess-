@@ -5,7 +5,7 @@ The project includes a fully interactive **drag-and-drop chess UI**, smart AI mo
 ---
 
 # 🚀 Live Demo  
-👉 https://chess-ai.onrender.com
+👉 https://mini-project-ai-chess.onrender.com/
 
 ---
 
