@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess AI - FastAPI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <style>
+        .board-container {
+            width: 400px;
+            height: 400px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>♛ Chess AI</h1>
+            <p>Play against a neural network trained on elite chess games</p>
+        </header>
+
+        <div class="game-container">
+            <div class="board-section">
+                <div class="status" id="status">Your turn (White)</div>
+                <div class="board-container">
+                    <div id="board"></div>
+                </div>
+                
+                <div class="controls">
+                    <button id="newGameBtn" class="btn btn-primary">New Game</button>
+                    <button id="undoBtn" class="btn btn-secondary">Undo Move</button>
+                    <button id="flipBtn" class="btn btn-secondary">Flip Board</button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="panel">
+                    <h3>Move History</h3>
+                    <div class="move-history" id="moveList">
+                        <div class="empty-message">No moves yet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Powered by FastAPI & PyTorch | Built with chess.js & chessboard.js</p>
+        </footer>
+    </div>
+
+    <!-- Load jQuery first (required by chessboard.js) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
